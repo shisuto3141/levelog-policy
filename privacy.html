@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー | LeveLog</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+      color: #1a1a1a;
+      background: #f7f8fa;
+    }
+    header { background: #0a0f1e; padding: 28px 24px; text-align: center; }
+    header h1 { font-size: 22px; font-weight: 700; color: #fff; letter-spacing: 0.05em; }
+    header p  { margin-top: 6px; font-size: 13px; color: rgba(255,255,255,0.5); }
+    .back { display: inline-block; margin: 20px 20px 0; font-size: 13px; color: #4caf50; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    .container { max-width: 760px; margin: 24px auto; padding: 0 20px 60px; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 32px; padding-bottom: 16px; border-bottom: 1px solid #e0e0e0; }
+    section { background: #fff; border-radius: 10px; padding: 28px 32px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+    section h2 { font-size: 16px; font-weight: 700; color: #0a0f1e; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid #4caf50; }
+    section p { color: #333; margin-bottom: 10px; }
+    section p:last-child { margin-bottom: 0; }
+    ol, ul { padding-left: 20px; color: #333; }
+    ol li, ul li { margin-bottom: 6px; }
+    .service-list { list-style: none; padding-left: 0; margin-top: 10px; }
+    .service-list li { padding: 8px 12px; background: #f5f7fa; border-left: 3px solid #4caf50; border-radius: 0 6px 6px 0; margin-bottom: 8px; font-size: 14px; }
+    .service-list li strong { color: #0a0f1e; }
+    .note { font-size: 12px; color: #888; }
+    .highlight { background: #f0faf0; border: 1px solid #c8e6c9; border-radius: 6px; padding: 12px 16px; font-size: 14px; color: #2e7d32; margin-top: 10px; }
+    footer { text-align: center; font-size: 12px; color: #aaa; padding: 24px; }
+    @media (max-width: 600px) { section { padding: 20px 18px; } }
+  </style>
+</head>
+<body>
+<header>
+  <h1>プライバシーポリシー</h1>
+  <p>LeveLog | Sisto AI Labs</p>
+</header>
+<a class="back" href="index.html">← 文書一覧に戻る</a>
+<div class="container">
+  <p class="meta">最終更新日：2026年5月5日</p>
+
+  <section>
+    <h2>第1条（目的）</h2>
+    <p>本プライバシーポリシーは、Sisto AI Labs（以下「開発者」といいます。）が提供するスマートフォンアプリケーション「LeveLog」（以下「本アプリ」といいます。）における、ユーザーの個人情報およびその他の情報の取扱いについて定めるものです。</p>
+    <p>本アプリは、ユーザーが入力したアクションログをAIで分析し、経験値ポイントに変換・記録するサービスを提供します。</p>
+    <div class="highlight">本アプリは13歳以上を対象としています。13歳未満の方のご利用はご遠慮ください。</div>
+  </section>
+
+  <section>
+    <h2>第2条（定義）</h2>
+    <ol>
+      <li>「ユーザー」とは、本アプリをダウンロードし、利用する個人をいいます。</li>
+      <li>「個人情報」とは、個人情報保護法に定められる「個人情報」をいいます。具体的には、生存する個人に関する情報であって、当該情報に含まれる氏名、生年月日その他の記述等により特定の個人を識別することができるものを指します。</li>
+      <li>「行動ログ」とは、ユーザーが本アプリ上で入力したアクションに関するテキスト情報およびそのAI分析結果を指します。</li>
+      <li>「Supabase」とは、開発者が本アプリのデータ管理のために利用するデータベースサービスを指します。</li>
+      <li>「汎用LLM」とは、開発者が行動ログのAI分析のために利用する大規模言語モデルを指します。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第3条（個人情報の取得）</h2>
+    <p>開発者は、ユーザーが本アプリを利用するにあたり、以下の個人情報を取得します。</p>
+    <ol>
+      <li>メールアドレス</li>
+      <li>ハッシュ化されたパスワード</li>
+      <li>ユーザー名（任意入力）</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第4条（行動ログおよびその他の情報の取得）</h2>
+    <p>開発者は、本アプリのサービス提供のために、以下の情報も取得します。</p>
+    <ol>
+      <li>行動ログテキスト</li>
+      <li>スキル経験値・レベル</li>
+      <li>プラン種別（free / premium）</li>
+      <li>購入情報</li>
+      <li>クラッシュログ</li>
+      <li>行動ログ（AI分析用）</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第5条（取得しない情報）</h2>
+    <p>開発者は、以下の情報を取得しません。</p>
+    <ol>
+      <li>位置情報</li>
+      <li>連絡先</li>
+      <li>カメラ・マイクへのアクセス</li>
+      <li>広告ID・端末ID</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第6条（個人情報の利用目的）</h2>
+    <p>開発者は、取得した個人情報を以下の目的で利用します。</p>
+    <ol>
+      <li>本アプリの提供、運営、保守、改善のため</li>
+      <li>ユーザー認証のため</li>
+      <li>ユーザーからの問い合わせへの対応のため</li>
+      <li>サービスに関する情報提供のため</li>
+      <li>サービスの利用状況の分析および改善のため</li>
+      <li>不正利用の防止および対応のため</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第7条（行動ログの利用）</h2>
+    <p>開発者は、ユーザーが入力した行動ログを、以下の目的で利用します。</p>
+    <ol>
+      <li>AIによる分析および経験値ポイントへの変換・記録のため</li>
+      <li>アプリのカレンダーへの表示のため</li>
+      <li>汎用LLMへの入力（AI分析用）</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第8条（個人情報の管理）</h2>
+    <ol>
+      <li>開発者は、個人情報への不正アクセス、紛失、破壊、改ざん、漏洩等を防止するため、技術的および組織的な安全対策を講じます。</li>
+      <li>開発者は、個人情報の取扱いにあたって、個人情報保護法およびその他の関連法令を遵守します。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第9条（個人情報の第三者提供）</h2>
+    <p>開発者は、サービス提供のために以下の外部サービスにデータを委託・送信する場合があります。</p>
+    <ul class="service-list">
+      <li><strong>Supabase</strong>（データベース）：メールアドレス、行動ログ等</li>
+      <li><strong>OpenAI</strong>（AI分析）：行動ログテキスト <span class="note">※分析後は保持しない</span></li>
+      <li><strong>Google Firebase</strong>（クラッシュ解析）：クラッシュログ</li>
+      <li><strong>Google Play</strong>（決済）：購入情報</li>
+    </ul>
+    <p style="margin-top:12px;">各サービスのプライバシーポリシーは各社のWebサイトをご確認ください。</p>
+    <div class="highlight">本アプリが利用する外部サービスの一部は、日本国外（主に米国）のサーバーにデータを保存します。</div>
+  </section>
+
+  <section>
+    <h2>第10条（個人情報の保持期間）</h2>
+    <p>ユーザーのログは、原則として過去1年間分を保持します。ただし、法令によりこれより長い期間の保持が義務付けられている場合、またはユーザーの同意がある場合は、その期間保持します。</p>
+  </section>
+
+  <section>
+    <h2>第11条（個人情報の開示、訂正、削除等）</h2>
+    <ol>
+      <li>ユーザーは、自己の個人情報について、開示、訂正、追加、削除等を求めることができます。</li>
+      <li>本アプリのアカウント設定画面からアカウントを削除することで、すべての個人情報を削除できます。</li>
+      <li>開発者は、ユーザーからの請求を受けた場合、法令に基づき適切に対応します。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第12条（Cookieおよび類似技術の利用）</h2>
+    <p>本アプリはモバイルアプリであり、Cookieは使用しません。</p>
+    <p>ただし、Firebase Crashlyticsによるクラッシュ情報の収集にはGoogle社の技術を使用します。これらの技術により収集される情報は、個人を特定するものではありません。</p>
+  </section>
+
+  <section>
+    <h2>第13条（プライバシーポリシーの変更）</h2>
+    <ol>
+      <li>開発者は、必要と判断した場合には、ユーザーに通知することなくいつでも本プライバシーポリシーを変更できるものとします。</li>
+      <li>変更後のプライバシーポリシーは、本アプリ上に掲示された時点から効力を生じるものとします。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>第14条（お問い合わせ窓口）</h2>
+    <p>本プライバシーポリシーに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+    <p><strong>Sisto AI Labs</strong></p>
+    <p><a href="mailto:sisto3141@gmail.com">sisto3141@gmail.com</a></p>
+  </section>
+
+  <p style="text-align:center; margin-top:32px; color:#aaa; font-size:13px;">以上</p>
+</div>
+<footer>&copy; 2026 Sisto AI Labs. All rights reserved.</footer>
+</body>
+</html>
