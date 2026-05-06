@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アカウント削除 | LeveLog</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+      color: #1a1a1a;
+      background: #f7f8fa;
+    }
+    header { background: #0a0f1e; padding: 28px 24px; text-align: center; }
+    header h1 { font-size: 22px; font-weight: 700; color: #fff; letter-spacing: 0.05em; }
+    header p  { margin-top: 6px; font-size: 13px; color: rgba(255,255,255,0.5); }
+    .back { display: inline-block; margin: 20px 20px 0; font-size: 13px; color: #4caf50; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    .container { max-width: 680px; margin: 24px auto; padding: 0 20px 60px; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 28px; padding-bottom: 16px; border-bottom: 1px solid #e0e0e0; }
+    .card { background: #fff; border-radius: 10px; padding: 28px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); margin-bottom: 16px; }
+    h2 { font-size: 16px; font-weight: 700; color: #0a0f1e; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid #e8f5e9; }
+    p  { font-size: 14px; color: #444; margin-bottom: 12px; }
+    ol, ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 14px; color: #444; margin-bottom: 6px; }
+    .step { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; }
+    .step-num {
+      min-width: 28px; height: 28px;
+      background: #4caf50; color: #fff;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 700; flex-shrink: 0; margin-top: 2px;
+    }
+    .step-body h3 { font-size: 14px; font-weight: 700; margin-bottom: 4px; color: #1a1a1a; }
+    .step-body p  { margin: 0; font-size: 13px; color: #666; }
+    .warn { background: #fff8e1; border: 1px solid #ffe082; border-radius: 8px; padding: 14px 18px; margin-bottom: 16px; font-size: 13px; color: #7a5800; }
+    .contact-box { background: #f0faf0; border: 1px solid #c8e6c9; border-radius: 8px; padding: 16px 20px; font-size: 14px; }
+    .contact-box a { color: #2e7d32; font-weight: 600; }
+    .deleted-data li { list-style: none; padding-left: 0; }
+    .deleted-data li::before { content: "✓ "; color: #4caf50; font-weight: 700; }
+    .kept-data li { list-style: none; padding-left: 0; }
+    .kept-data li::before { content: "— "; color: #aaa; }
+    footer { text-align: center; font-size: 12px; color: #aaa; padding: 24px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>アカウント削除リクエスト</h1>
+  <p>LeveLog | Sisto AI Labs</p>
+</header>
+<a class="back" href="index.html">← 文書一覧に戻る</a>
+<div class="container">
+  <p class="meta">最終更新日：2026年5月6日</p>
+
+  <!-- アプリ内から削除 -->
+  <div class="card">
+    <h2>🗑️ アプリからアカウントを削除する</h2>
+    <p>LeveLog では、アプリ内からご自身でアカウントおよびすべてのデータを削除できます。以下の手順でお進みください。</p>
+
+    <div class="warn">
+      ⚠️ アカウントを削除すると、以下のデータはすべて完全に削除されます。この操作は取り消せません。
+    </div>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <h3>アカウント画面を開く</h3>
+        <p>画面右上のアカウントアイコン（または下部ナビゲーション）から「アカウント」を開く</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <h3>「危険ゾーン」セクションを確認</h3>
+        <p>画面下部の「⚠️ 危険ゾーン」セクションまでスクロール</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <h3>「アカウントを完全削除」をタップ</h3>
+        <p>確認ダイアログで「すべて削除してアカウントを消去」を選択</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <h3>削除完了</h3>
+        <p>即時にアカウントとすべてのデータが削除され、ログイン画面に戻ります</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 削除されるデータ -->
+  <div class="card">
+    <h2>📋 削除されるデータ</h2>
+    <ul class="deleted-data">
+      <li>メールアドレス・認証情報（Supabase アカウント）</li>
+      <li>スキル EXP・レベルデータ</li>
+      <li>行動ログ・カレンダー履歴</li>
+      <li>キャラクター解放記録</li>
+      <li>プロフィール情報（表示名・プランなど）</li>
+    </ul>
+    <p style="font-size:13px; color:#888; margin-top:8px;">
+      ※ Google Play の課金履歴はGoogle側に保持されます（当アプリでは管理しておりません）。
+    </p>
+  </div>
+
+  <!-- 部分削除 -->
+  <div class="card">
+    <h2>🗂️ アカウントを残したままデータを削除する</h2>
+    <p>アカウントを削除せずに、特定のデータのみを削除することもできます。<br>アカウント画面の「⚠️ 危険ゾーン」セクションから以下の操作が可能です。</p>
+
+    <div class="step">
+      <div class="step-num">A</div>
+      <div class="step-body">
+        <h3>スキルデータを削除</h3>
+        <p>スキル EXP・キャラクター解放記録をリセットします。行動ログは保持されます。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">B</div>
+      <div class="step-body">
+        <h3>行動ログを削除</h3>
+        <p>カレンダーに表示される行動ログの履歴を削除します。スキルデータは保持されます。</p>
+      </div>
+    </div>
+
+    <p style="font-size:13px; color:#888; margin-top:4px;">
+      ※ メールによる部分削除リクエストも受け付けています。削除を希望するデータの種別をお知らせください。
+    </p>
+  </div>
+
+  <!-- メールで削除依頼 -->
+  <div class="card">
+    <h2>✉️ アプリが使用できない場合</h2>
+    <p>アプリへのアクセスが困難な場合は、以下のメールアドレスまで削除リクエストをお送りください。<br>件名に「アカウント削除リクエスト」と記載し、登録済みのメールアドレスをお知らせください。</p>
+    <div class="contact-box">
+      お問い合わせ先：<a href="mailto:sisto3141@gmail.com">sisto3141@gmail.com</a><br>
+      <span style="font-size:12px; color:#555;">受付後、7営業日以内に対応いたします。</span>
+    </div>
+  </div>
+
+</div>
+<footer>&copy; 2026 Sisto AI Labs. All rights reserved.</footer>
+</body>
+</html>
