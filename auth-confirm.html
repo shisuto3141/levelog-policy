@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>登録完了 | LeveLog</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+      background: #0a0f1e;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 48px 36px;
+      text-align: center;
+      max-width: 400px;
+      width: 100%;
+    }
+    .icon { font-size: 64px; margin-bottom: 20px; }
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 8px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 32px;
+      background: #4caf50;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 12px;
+      text-decoration: none;
+      letter-spacing: 0.03em;
+    }
+    .btn:hover { background: #43a047; }
+    .countdown {
+      margin-top: 20px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+    }
+    .manual {
+      margin-top: 16px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.25);
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+  <div class="icon">🎉</div>
+  <h1>登録完了！</h1>
+  <p>メールアドレスの確認が完了しました。</p>
+  <p>LeveLog アプリに戻ってログインしてください。</p>
+
+  <a id="openBtn" class="btn" href="#">LeveLog を開く</a>
+
+  <p class="countdown" id="countdown">3秒後に自動でアプリを開きます...</p>
+  <p class="manual">自動で開かない場合はボタンをタップしてください</p>
+</div>
+
+<script>
+  // URL のパラメータをそのままアプリのディープリンクに渡す
+  const params = window.location.search;   // ?token_hash=xxx&type=signup
+  const hash   = window.location.hash;     // #access_token=xxx... (implicit flow)
+  const deepLink = 'com.levelog.sisto://login-callback' + params + hash;
+
+  document.getElementById('openBtn').href = deepLink;
+
+  // カウントダウン後に自動リダイレクト
+  let count = 3;
+  const el = document.getElementById('countdown');
+
+  const timer = setInterval(() => {
+    count--;
+    if (count > 0) {
+      el.textContent = count + '秒後に自動でアプリを開きます...';
+    } else {
+      clearInterval(timer);
+      el.textContent = 'アプリを起動しています...';
+      window.location.href = deepLink;
+    }
+  }, 1000);
+</script>
+</body>
+</html>
